@@ -1,4 +1,4 @@
-# Greeting Practice
+# Greeting Script
 
 This small PowerShell script prints a greeting for the name you enter.
 
